@@ -1,0 +1,1 @@
+{"auc": {"Grid only": 0.914, "Random Forest": 0.934, "XGBoost": 0.936}, "winner_picked": "35/68", "importance": {"grid": 0.726, "driver_avg_finish": 0.07, "team_avg_finish": 0.058, "team_avg_grid": 0.108, "races_before": 0.038}}
